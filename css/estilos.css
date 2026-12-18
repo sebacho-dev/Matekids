@@ -1,0 +1,493 @@
+
+/* FUENTES */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap');
+
+
+/* GENERALES */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #F1F5FF url("./img/fondo-matematicas-ilustrado.png") center / cover fixed;
+    color: #28365B;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+}
+
+
+/* ENCABEZADO Y MENU */
+
+header {
+    background: #28C7B7;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px #159EAA;
+    margin: 5px;
+}
+
+header p {
+    font-size: 19px;
+    font-weight: 800;
+}
+
+nav {
+    background: white;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: #28365B;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #28C7B7;
+}
+
+
+/* CONTENIDO */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    color: #293B68;
+    margin-bottom: 25px;
+}
+
+
+/* BIENVENIDA */
+
+#inicio {
+    background: #FFF0BD;
+    padding: 35px 45px;
+    border: 3px solid white;
+    border-radius: 25px;
+    box-shadow: 0 7px #EBD58E;
+    margin-bottom: 35px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.bienvenida-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+}
+
+.bienvenida-texto {
+    flex: 1;
+}
+
+.etiqueta-bienvenida {
+    display: inline-block;
+    background: #B5EFD6;
+    color: #237B65;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 900;
+    margin-bottom: 12px;
+}
+
+#inicio h2 {
+    text-align: left;
+    font-size: 38px;
+    color: #293B68;
+    margin: 8px 0 15px;
+}
+
+#inicio p {
+    font-size: 18px;
+    line-height: 1.7;
+    font-weight: 700;
+    max-width: 480px;
+    margin-bottom: 25px;
+}
+
+.boton-comenzar {
+    display: inline-block;
+    background: #28C7B7;
+    color: white;
+    text-decoration: none;
+    font: 700 18px 'Fredoka', sans-serif;
+    padding: 14px 24px;
+    border-radius: 15px;
+    box-shadow: 0 5px #159EAA;
+    transition: 0.2s;
+}
+
+.boton-comenzar:hover {
+    background: #159EAA;
+    transform: translateY(-3px);
+}
+
+.bienvenida-mascota {
+    flex: 0 0 280px;
+    height: 220px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FFE49B;
+    border: 5px solid white;
+    border-radius: 50%;
+}
+
+.bienvenida-mascota .mascota {
+    font-size: 115px;
+    margin: 0;
+    z-index: 2;
+}
+
+.simbolo {
+    position: absolute;
+    font: 700 38px 'Fredoka', sans-serif;
+    color: #8260D8;
+}
+
+.simbolo-suma {
+    top: 15px;
+    left: 50px;
+}
+
+.simbolo-multiplicar {
+    top: 20px;
+    right: 50px;
+    color: #F18A9C;
+}
+
+.simbolo-resta {
+    bottom: 15px;
+    left: 50px;
+    color: #28A879;
+}
+
+.simbolo-dividir {
+    bottom: 15px;
+    right: 50px;
+}
+
+
+/* JUEGOS */
+
+.contenedor-juegos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+article {
+    width: 210px;
+    padding: 25px 20px;
+    text-align: center;
+    border: 3px solid white;
+    border-radius: 22px;
+    box-shadow: 0 7px rgba(40, 50, 90, 0.12);
+}
+
+article h3 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+article p {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.7;
+    color: #394766;
+}
+
+.sumas {
+    background: #FFE49B;
+}
+
+.restas {
+    background: #B5EFD6;
+}
+
+.multiplicaciones {
+    background: #D5C8FF;
+}
+
+.divisiones {
+    background: #FFC5CC;
+}
+
+.reto {
+    background: #B9DFFF;
+}
+
+.icono-juego {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+
+/* BOTONES */
+
+button {
+    background: #4263EB;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 13px;
+    font: 600 16px 'Fredoka', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 5px #2949B8;
+    transition: 0.2s;
+}
+
+button:hover:not(:disabled) {
+    background: #2949C9;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+
+/* JUEGOS MATEMATICOS */
+
+.juego {
+    background: white;
+    padding: 30px;
+    margin-top: 35px;
+    border: 4px solid #FFE49B;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 7px #EBD58E;
+}
+
+.juego[hidden] {
+    display: none;
+}
+
+.juego h2 {
+    color: #4263EB;
+    font-size: 32px;
+}
+
+.juego p {
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.operacion {
+    background: #FFF0BD;
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 300px;
+    border-radius: 20px;
+}
+
+.operacion h3 {
+    font-size: 45px;
+    color: #28365B;
+    margin: 10px;
+}
+
+
+/* RESPUESTAS */
+
+.respuestas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.respuestas button {
+    background: #B5EFD6;
+    color: #28365B;
+    font-size: 22px;
+    min-width: 85px;
+    padding: 18px;
+    box-shadow: 0 5px #80D5B0;
+}
+
+.respuestas button:hover:not(:disabled) {
+    background: #28C7B7;
+    color: white;
+}
+
+
+/* MENSAJES */
+
+.mensaje-juego {
+    color: #4263EB;
+    min-height: 28px;
+}
+
+.mensaje-correcto {
+    color: #159B63 !important;
+}
+
+.mensaje-error {
+    color: #D94848 !important;
+}
+
+
+/* NAVEGACION DE LOS JUEGOS */
+
+.siguiente-pregunta,
+.volver-menu,
+.repetir-juego {
+    margin: 10px;
+}
+
+.volver-menu {
+    background: #64748B;
+    box-shadow: 0 5px #475569;
+}
+
+.volver-menu:hover:not(:disabled) {
+    background: #475569;
+}
+
+.repetir-juego {
+    background: #28A879;
+    box-shadow: 0 5px #167B56;
+}
+
+.repetir-juego:hover:not(:disabled) {
+    background: #167B56;
+}
+
+
+/* PROGRESO */
+
+#progreso {
+    background: white;
+    padding: 25px;
+    margin-top: 35px;
+    border: 3px solid white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(40, 50, 90, 0.07);
+}
+
+#progreso p {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 2;
+}
+
+
+/* PIE DE PAGINA */
+
+footer {
+    background: #28365B;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        padding: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    #inicio {
+        padding: 25px 20px;
+    }
+
+    .bienvenida-contenido {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    #inicio h2 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    #inicio p {
+        font-size: 16px;
+    }
+
+    .bienvenida-mascota {
+        flex-basis: auto;
+        width: 210px;
+        height: 180px;
+    }
+
+    .bienvenida-mascota .mascota {
+        font-size: 95px;
+    }
+
+    .simbolo {
+        font-size: 30px;
+    }
+
+    article {
+        width: 100%;
+    }
+
+    .juego {
+        padding: 20px 12px;
+    }
+
+    .operacion h3 {
+        font-size: 35px;
+    }
+
+    .respuestas {
+        gap: 12px;
+    }
+
+    .respuestas button {
+        min-width: 75px;
+        padding: 15px;
+    }
+}

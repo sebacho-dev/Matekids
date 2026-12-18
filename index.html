@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MateKids - Aprende jugando</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>🦎 MateKids</h1>
+        <p>¡Aprende, juega y diviértete!</p>
+    </header>
+
+    <!-- MENU DE NAVEGACION -->
+    <nav>
+        <a href="#inicio">🏠 Inicio</a>
+        <a href="#juegos">🎮 Juegos</a>
+        <a href="#progreso">⭐ Mi progreso</a>
+    </nav>
+
+    <main>
+
+<!-- BIENVENIDA -->
+<section id="inicio">
+
+    <div class="bienvenida-contenido">
+
+        <div class="bienvenida-texto">
+            <span class="etiqueta-bienvenida">🦎 ¡Bienvenido a MateKids!</span>
+
+            <h2>¡Hola, pequeño matemático!</h2>
+
+            <p>
+                ¿Estás listo para aprender, jugar y convertirte
+                en un campeón de las matemáticas?
+            </p>
+
+            <a href="#juegos" class="boton-comenzar">
+                🎮 ¡Comenzar aventura!
+            </a>
+        </div>
+
+        <div class="bienvenida-mascota">
+            <span class="simbolo simbolo-suma">+</span>
+            <span class="simbolo simbolo-multiplicar">×</span>
+
+            <div class="mascota">🦎</div>
+
+            <span class="simbolo simbolo-resta">−</span>
+            <span class="simbolo simbolo-dividir">÷</span>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- MENU DE JUEGOS -->
+        <section id="juegos">
+
+            <h2>🎮 Elige tu aventura</h2>
+
+            <div class="contenedor-juegos">
+
+                <article class="sumas">
+                    <div class="icono-juego">➕</div>
+                    <h3>Súper Sumas</h3>
+                    <p>¡Suma números y demuestra tus habilidades!</p>
+                    <button type="button" data-juego="juego-sumas">
+                        Jugar ahora
+                    </button>
+                </article>
+
+                <article class="restas">
+                    <div class="icono-juego">➖</div>
+                    <h3>Restas Divertidas</h3>
+                    <p>Resuelve las restas y supera el desafío.</p>
+                    <button type="button" data-juego="juego-restas">
+                        Jugar ahora
+                    </button>
+                </article>
+
+                <article class="multiplicaciones">
+                    <div class="icono-juego">✖️</div>
+                    <h3>Multiplica y Gana</h3>
+                    <p>¡Multiplica y consigue muchas estrellas!</p>
+                    <button type="button" data-juego="juego-multiplicaciones">
+                        Jugar ahora
+                    </button>
+                </article>
+
+                <article class="divisiones">
+                    <div class="icono-juego">➗</div>
+                    <h3>Divisiones Mágicas</h3>
+                    <p>Reparte los números y encuentra el resultado.</p>
+                    <button type="button" data-juego="juego-divisiones">
+                        Jugar ahora
+                    </button>
+                </article>
+
+                <article class="reto">
+                    <div class="icono-juego">🏆</div>
+                    <h3>Reto Matemático</h3>
+                    <p>¡Pon a prueba todo lo que has aprendido!</p>
+                    <button type="button" data-juego="juego-reto">
+                        Jugar ahora
+                    </button>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- JUEGO 1: SUMAS -->
+        <section id="juego-sumas" class="juego" hidden>
+
+            <h2>➕ Súper Sumas</h2>
+
+            <p class="pregunta-numero">Pregunta 1 de 5</p>
+
+            <p>⭐ Estrellas:
+                <span class="estrellas-juego">0</span>
+            </p>
+
+            <div class="operacion">
+                <h3 class="pregunta-operacion">8 + 5 = ?</h3>
+            </div>
+
+            <div class="respuestas"></div>
+
+            <p class="mensaje-juego">¡Selecciona tu respuesta!</p>
+
+            <button type="button" class="siguiente-pregunta" hidden>
+                Siguiente pregunta
+            </button>
+
+            <button type="button" class="volver-menu">
+                ⬅ Volver al menú
+            </button>
+
+            <button type="button" class="repetir-juego" hidden>
+                🔄 Jugar de nuevo
+            </button>
+
+        </section>
+
+        <!-- JUEGO 2: RESTAS -->
+        <section id="juego-restas" class="juego" hidden>
+
+            <h2>➖ Restas Divertidas</h2>
+
+            <p class="pregunta-numero">Pregunta 1 de 5</p>
+
+            <p>⭐ Estrellas:
+                <span class="estrellas-juego">0</span>
+            </p>
+
+            <div class="operacion">
+                <h3 class="pregunta-operacion">15 - 7 = ?</h3>
+            </div>
+
+            <div class="respuestas"></div>
+
+            <p class="mensaje-juego">¡Selecciona tu respuesta!</p>
+
+            <button type="button" class="siguiente-pregunta" hidden>
+                Siguiente pregunta
+            </button>
+
+            <button type="button" class="volver-menu">
+                ⬅ Volver al menú
+            </button>
+
+            <button type="button" class="repetir-juego" hidden>
+                🔄 Jugar de nuevo
+            </button>
+
+        </section>
+
+        <!-- JUEGO 3: MULTIPLICACIONES -->
+        <section id="juego-multiplicaciones" class="juego" hidden>
+
+            <h2>✖️ Multiplica y Gana</h2>
+
+            <p class="pregunta-numero">Pregunta 1 de 5</p>
+
+            <p>⭐ Estrellas:
+                <span class="estrellas-juego">0</span>
+            </p>
+
+            <div class="operacion">
+                <h3 class="pregunta-operacion">6 × 4 = ?</h3>
+            </div>
+
+            <div class="respuestas"></div>
+
+            <p class="mensaje-juego">¡Selecciona tu respuesta!</p>
+
+            <button type="button" class="siguiente-pregunta" hidden>
+                Siguiente pregunta
+            </button>
+
+            <button type="button" class="volver-menu">
+                ⬅ Volver al menú
+            </button>
+
+            <button type="button" class="repetir-juego" hidden>
+                🔄 Jugar de nuevo
+            </button>
+
+        </section>
+
+        <!-- JUEGO 4: DIVISIONES -->
+        <section id="juego-divisiones" class="juego" hidden>
+
+            <h2>➗ Divisiones Mágicas</h2>
+
+            <p class="pregunta-numero">Pregunta 1 de 5</p>
+
+            <p>⭐ Estrellas:
+                <span class="estrellas-juego">0</span>
+            </p>
+
+            <div class="operacion">
+                <h3 class="pregunta-operacion">20 ÷ 4 = ?</h3>
+            </div>
+
+            <div class="respuestas"></div>
+
+            <p class="mensaje-juego">¡Selecciona tu respuesta!</p>
+
+            <button type="button" class="siguiente-pregunta" hidden>
+                Siguiente pregunta
+            </button>
+
+            <button type="button" class="volver-menu">
+                ⬅ Volver al menú
+            </button>
+
+            <button type="button" class="repetir-juego" hidden>
+                🔄 Jugar de nuevo
+            </button>
+
+        </section>
+
+        <!-- JUEGO 5: RETO MATEMATICO -->
+        <section id="juego-reto" class="juego" hidden>
+
+            <h2>🏆 Reto Matemático</h2>
+
+            <p class="pregunta-numero">Pregunta 1 de 5</p>
+
+            <p>⭐ Estrellas:
+                <span class="estrellas-juego">0</span>
+            </p>
+
+            <div class="operacion">
+                <h3 class="pregunta-operacion">10 + 5 × 2 = ?</h3>
+            </div>
+
+            <div class="respuestas"></div>
+
+            <p class="mensaje-juego">¡Selecciona tu respuesta!</p>
+
+            <button type="button" class="siguiente-pregunta" hidden>
+                Siguiente pregunta
+            </button>
+
+            <button type="button" class="volver-menu">
+                ⬅ Volver al menú
+            </button>
+
+            <button type="button" class="repetir-juego" hidden>
+                🔄 Jugar de nuevo
+            </button>
+
+        </section>
+
+        <!-- PROGRESO -->
+        <section id="progreso">
+
+            <h2>⭐ Mi progreso</h2>
+
+            <p>Mis estrellas:
+                <span id="total-estrellas">0</span> ⭐
+            </p>
+
+            <p>Mi nivel:
+                <span id="nivel-jugador">1</span> 🎖️
+            </p>
+
+            <p>Retos completados:
+                <span id="retos-completados">0</span> 🎯
+            </p>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+        <p>MateKids © 2026 - ¡Aprender es una aventura!</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
